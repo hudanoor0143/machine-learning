@@ -1,0 +1,27 @@
+# Core scientific computing
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+
+# Machine learning
+scikit-learn
+joblib
+
+# Deep learning
+torch
+torchvision
+
+# NLP / LLMs
+transformers
+tokenizers
+
+# MLOps
+mlflow
+
+# Jupyter
+jupyter
+notebook
+ipykernel
+ipywidgets
