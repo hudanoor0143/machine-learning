@@ -8,7 +8,9 @@ A hands-on implementation of machine learning concepts from scratch — covering
 
 | # | Folder | Topics |
 | --- | --- | --- |
-| 0 | `00_matplotlib` | plot(), Markers, Format Strings, Line Styles, Subplots, Scatter, Bar, Pie |
+| 0 | `00_prerequisites/01_matplotlib` | plot(), Markers, Format Strings, Line Styles, Subplots, Scatter, Bar, Pie |
+| 0 | `00_prerequisites/02_numpy` | Arrays, Shapes, reshape/ravel, Indexing, Broadcasting, Linear Algebra, Random Numbers |
+| 0 | `00_prerequisites/03_pandas` | Series, DataFrame, Filtering, Groupby, Merge, Missing Values, ML Preprocessing |
 | 1 | `01_core_concepts` | Model, Algorithm, Loss Function, Cross-Validation, Overfitting, Bias-Variance Tradeoff |
 | 2 | `02_data_fundamentals` | EDA, Feature Engineering, Encoding, Outlier Detection, Feature Importance |
 | 3 | `03_supervised_learning` | Linear & Logistic Regression from scratch, Gradient Descent, Forward & Backpropagation, Hyperparameter Tuning |
@@ -43,8 +45,16 @@ source .venv/bin/activate
 
 ### Install dependencies
 
+For notebooks 00–03 (start here):
+
 ```bash
 pip install -r requirements.txt
+```
+
+For notebooks 04–08 (install when you reach Neural Networks):
+
+```bash
+pip install -r requirements-deep-learning.txt
 ```
 
 ### Launch Jupyter
@@ -53,7 +63,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Open the notebooks in order, starting from `01_core_concepts`. Each notebook is self-contained — run it top to bottom.
+Open the notebooks in order, starting from `00_prerequisites`. Each notebook is self-contained — run it top to bottom.
 
 ---
 

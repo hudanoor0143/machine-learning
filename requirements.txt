@@ -1,3 +1,6 @@
+# Install this first — covers notebooks 00 through 03
+# pip install -r requirements.txt
+
 # Core scientific computing
 numpy
 pandas
@@ -9,19 +12,8 @@ scipy
 scikit-learn
 joblib
 
-# Deep learning
-torch
-torchvision
-
-# NLP / LLMs
-transformers
-tokenizers
-
-# MLOps
-mlflow
-
-# Jupyter
-jupyter
-notebook
-ipykernel
-ipywidgets
+# # Jupyter
+# jupyter
+# notebook
+# ipykernel
+# ipywidgets

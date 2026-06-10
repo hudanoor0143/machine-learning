@@ -1,0 +1,13 @@
+# Install when you reach notebook 04 (Neural Networks) and beyond
+# pip install -r requirements-deep-learning.txt
+
+# Deep learning
+torch
+torchvision
+
+# NLP / LLMs
+transformers
+tokenizers
+
+# MLOps
+mlflow
