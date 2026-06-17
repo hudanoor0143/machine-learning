@@ -11,9 +11,3 @@ scipy
 # Machine learning
 scikit-learn
 joblib
-
-# # Jupyter
-# jupyter
-# notebook
-# ipykernel
-# ipywidgets
